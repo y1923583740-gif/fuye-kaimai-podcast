@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>副业开麦</title>
+    <link>https://y1923583740-gif.github.io/fuye-kaimai-podcast/</link>
+    <atom:link href="https://y1923583740-gif.github.io/fuye-kaimai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-cn</language>
+    <description>小舟和阿哲用数据拆解 AI 副业与赚钱方法，不卖课，不喊口号</description>
+    <itunes:author>小舟与阿哲</itunes:author>
+    <itunes:summary>小舟和阿哲用数据拆解 AI 副业与赚钱方法，不卖课，不喊口号</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>小舟与阿哲</itunes:name>
+      <itunes:email>1923583740@qq.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://y1923583740-gif.github.io/fuye-kaimai-podcast/cover.jpg"/>
+    <image>
+      <url>https://y1923583740-gif.github.io/fuye-kaimai-podcast/cover.jpg</url>
+      <title>副业开麦</title>
+      <link>https://y1923583740-gif.github.io/fuye-kaimai-podcast/</link>
+    </image>
+    <itunes:category text="Business">
+      <itunes:category text="Entrepreneurship"/>
+    </itunes:category>
+
+    <item>
+      <title>AI副业的钱，换位置了</title>
+      <description>副业开麦第一期：小舟和阿哲用 Upwork 与 Fiverr 2026 年官方数据，拆解 AI 副业的钱从哪里流走了、又流向了哪里</description>
+      <content:encoded><![CDATA[副业开麦第一期：小舟和阿哲用 Upwork 与 Fiverr 2026 年官方数据，拆解 AI 副业的钱从哪里流走了、又流向了哪里]]></content:encoded>
+      <pubDate>Sun, 06 Dec 2026 16:23:35 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1525319820666088/249426a4-d06c-4997-b660-1fd85b77d96a/ep-c6341cd4-faaa-4c4d-9dd0-0739b5d47810.mp3" length="3741822" type="audio/mpeg"/>
+      <guid isPermaLink="false">f45de4c6-01f1-4a43-a058-d3d8d1b2aaae</guid>
+      <itunes:duration>232</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://y1923583740-gif.github.io/fuye-kaimai-podcast/cover.jpg"/>
+    </item>
+
+  </channel>
+</rss>
