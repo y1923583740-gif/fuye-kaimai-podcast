@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
-  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:itunes="http://itunes.com/dtds/podcast-1.0.dtd"
   xmlns:content="http://purl.org/rss/1.0/modules/content/"
   xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -26,6 +26,19 @@
     <itunes:category text="Business">
       <itunes:category text="Entrepreneurship"/>
     </itunes:category>
+
+    <item>
+      <title>报价怎么定：先算成本，再看同行</title>
+      <description>副业开麦第七期：兑现上期预告，报价先算成本底线再看同行校验——真实工时、平台抽成倒推、三档套餐与切小交付，而不是硬降价。</description>
+      <content:encoded><![CDATA[副业开麦第七期：兑现上期预告，报价先算成本底线再看同行校验——真实工时、平台抽成倒推、三档套餐与切小交付，而不是硬降价。]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 01:39:06 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1525319820666088/249426a4-d06c-4997-b660-1fd85b77d96a/ep-b63d164a-7a85-42d7-ac13-1f2f87639bb0.mp3" length="5709668" type="audio/mpeg"/>
+      <guid isPermaLink="false">f9f2b6c2-25f2-4fb9-a374-657984c2cef0</guid>
+      <itunes:duration>355</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://y1923583740-gif.github.io/fuye-kaimai-podcast/cover.jpg"/>
+    </item>
 
     <item>
       <title>拖延一笔账：晚开始一个月，到底少了什么</title>
@@ -61,6 +74,7 @@
       <enclosure url="https://muse.ai/podcasts/media/1525319820666088/249426a4-d06c-4997-b660-1fd85b77d96a/ep-dbf94a0b-61d7-4367-b959-635dca2dd4c4.mp3" length="5953662" type="audio/mpeg"/>
       <guid isPermaLink="false">d405c0a5-e03d-4248-8312-cbc9a8a0cf59</guid>
       <itunes:duration>370</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://y1923583740-gif.github.io/fuye-kaimai-podcast/cover.jpg"/>
     </item>
